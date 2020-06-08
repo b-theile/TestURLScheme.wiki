@@ -1,5 +1,3 @@
-## Android
-
 On Android there will be used the standard "interacting with other apps" (https://developer.android.com/training/basics/intents/result.html) with `StartActivityForResult`. We have assigned a xml SingleStart demo string in the app:
 
     string xmlSendData = "42<?xml version=\"1.0\" encoding=\"utf-8\"?><SingleStart xmlns=\"urn:ZIV-schema\" TransmissionId=\"2016-10-13\"> <Version>1.00</Version> <FuelId>FUEL_NAT_GAS</FuelId> <RequiredMeasurements>REQ_MEAS_BIMSCHV</RequiredMeasurements> </SingleStart>";
