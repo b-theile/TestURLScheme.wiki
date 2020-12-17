@@ -6,3 +6,6 @@ It is a Xamarin Forms app, so most of the UI and business logic is in the "Core"
 Android [https://github.com/b-theile/TestURLScheme/wiki/Android]
 
 iOS [https://github.com/b-theile/TestURLScheme/wiki/iOS]
+
+
+Supported Fuel Ids [https://github.com/b-theile/TestURLScheme/wiki/Supported-fuel-Ids]
