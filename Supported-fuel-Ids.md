@@ -1,0 +1,27 @@
+<table>
+<tr><th>FUEL_LIGHT_OIL</th></tr>
+<tr><th>FUEL_NAT_GAS</th></tr>
+<tr><th>FUEL_CITY_GAS</th>/tr>
+<tr><th>FUEL_COKE_GAS</th></tr>
+<tr><th>FUEL_PROPANE</th>/tr>
+<tr><th>FUEL_BUTANE</th></tr>
+<tr><th>FUEL_HEAVY_OIL</th></tr>
+<tr><th>FUEL_BROWN_COAL</th></tr>
+<tr><th>FUEL_HARD_COAL</th></tr>
+<tr><th>FUEL_PELLETS</th>/tr>
+<tr><th>FUEL_RAPE_OIL</th></tr>
+<tr><th>FUEL_LEAN_COAL</th></tr>
+<tr><th>FUEL_WOOD</th>/tr>
+<tr><th>FUEL_BRIQUETTES</th></tr>
+<tr><th>FUEL_WOOD_CHIPS</th></tr>
+<tr><th>FUEL_WOOD_SHAVINGS</th></tr>
+<tr><th>FUEL_GRAIN</th>/tr>
+<tr><th>FUEL_BIO_GAS</th>/tr>
+<tr><th>FUEL_OTHER</th></tr>
+<tr><th>MRU specific fuels</th></tr>
+<tr><th>FUEL_DIESEL</th></tr>
+<tr><th>FUEL_COAL</th></tr>
+<tr><th>FUEL_KEROSINE</th></tr>
+<tr><th>FUEL_PETROL</th></tr>
+<tr><th>FUEL_LPG</th></tr>
+</table>
