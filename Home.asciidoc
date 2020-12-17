@@ -2,3 +2,7 @@
 
 This app is to demonstrate how to natively interact with the MRU4u app from MRU GmbH (www.mru.eu) with the help of the xml based ZIV interface (www.schornsteinfeger.de). 
 It is a Xamarin Forms app, so most of the UI and business logic is in the "Core" project. The platform specific functions are in the iOS, Droid, etc. projects. The projects communicate through messages, that can be subscribed and then send through the projects.
+
+Android [https://github.com/b-theile/TestURLScheme/wiki/Android]
+
+iOS [https://github.com/b-theile/TestURLScheme/wiki/iOS]
